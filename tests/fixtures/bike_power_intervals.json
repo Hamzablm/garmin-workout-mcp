@@ -1,0 +1,45 @@
+{
+  "name": "Bike VO2 3x5",
+  "sport": "cycling",
+  "steps": [
+    {
+      "kind": "warmup",
+      "duration": "15min",
+      "target": {
+        "kind": "power",
+        "min_value": 120,
+        "max_value": 180,
+        "unit": "W"
+      }
+    },
+    {
+      "kind": "repeat",
+      "repeat": 3,
+      "steps": [
+        {
+          "kind": "interval",
+          "duration": "5min",
+          "target": {
+            "kind": "power",
+            "min_value": 280,
+            "max_value": 320,
+            "unit": "W"
+          }
+        },
+        {
+          "kind": "recovery",
+          "duration": "5min",
+          "target": {
+            "kind": "power",
+            "max_value": 140,
+            "unit": "W"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "cooldown",
+      "duration": "10min"
+    }
+  ]
+}

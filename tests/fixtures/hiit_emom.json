@@ -1,0 +1,22 @@
+{
+  "name": "HIIT EMOM 12",
+  "sport": "hiit",
+  "steps": [
+    {
+      "kind": "repeat",
+      "repeat": 12,
+      "label": "EMOM",
+      "steps": [
+        {
+          "kind": "exercise",
+          "exercise_name": "burpee",
+          "reps": 10
+        },
+        {
+          "kind": "rest",
+          "duration": "40s"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Pilates Core",
+  "sport": "pilates",
+  "steps": [
+    {
+      "kind": "warmup",
+      "duration": "4min"
+    },
+    {
+      "kind": "exercise",
+      "label": "Core sequence",
+      "duration": "18min"
+    },
+    {
+      "kind": "cooldown",
+      "duration": "5min"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Pool 8x50",
+  "sport": "swimming",
+  "steps": [
+    {
+      "kind": "warmup",
+      "laps": 8
+    },
+    {
+      "kind": "repeat",
+      "repeat": 8,
+      "steps": [
+        {
+          "kind": "interval",
+          "laps": 2
+        },
+        {
+          "kind": "rest",
+          "duration": "20s"
+        }
+      ]
+    },
+    {
+      "kind": "cooldown",
+      "laps": 4
+    }
+  ]
+}

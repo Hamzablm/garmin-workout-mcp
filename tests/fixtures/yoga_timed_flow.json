@@ -1,0 +1,21 @@
+{
+  "name": "Yoga Flow",
+  "sport": "yoga",
+  "steps": [
+    {
+      "kind": "exercise",
+      "label": "Sun salutation",
+      "duration": "5min"
+    },
+    {
+      "kind": "exercise",
+      "label": "Standing flow",
+      "duration": "12min"
+    },
+    {
+      "kind": "cooldown",
+      "label": "Savasana",
+      "duration": "6min"
+    }
+  ]
+}

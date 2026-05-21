@@ -1,0 +1,10 @@
+{
+  "name": "Blurry workout",
+  "sport": "running",
+  "steps": [
+    {
+      "kind": "interval",
+      "label": "Unreadable main set"
+    }
+  ]
+}

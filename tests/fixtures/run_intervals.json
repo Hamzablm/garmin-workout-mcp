@@ -1,0 +1,41 @@
+{
+  "name": "Track 400s",
+  "sport": "running",
+  "steps": [
+    {
+      "kind": "warmup",
+      "duration": "10min",
+      "target": {
+        "kind": "effort",
+        "label": "easy"
+      }
+    },
+    {
+      "kind": "repeat",
+      "repeat": 6,
+      "steps": [
+        {
+          "kind": "interval",
+          "distance": "400m",
+          "target": {
+            "kind": "pace",
+            "value": 4.0,
+            "unit": "min_per_km"
+          }
+        },
+        {
+          "kind": "recovery",
+          "duration": "90s",
+          "target": {
+            "kind": "effort",
+            "label": "recovery"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "cooldown",
+      "duration": "8min"
+    }
+  ]
+}

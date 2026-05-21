@@ -1,0 +1,31 @@
+{
+  "name": "Strength A",
+  "sport": "strength",
+  "steps": [
+    {
+      "kind": "repeat",
+      "repeat": 3,
+      "label": "Main circuit",
+      "steps": [
+        {
+          "kind": "exercise",
+          "exercise_name": "push up",
+          "reps": 15
+        },
+        {
+          "kind": "exercise",
+          "exercise_name": "goblet squat",
+          "reps": 12,
+          "weight": {
+            "value": 16,
+            "unit": "kg"
+          }
+        },
+        {
+          "kind": "rest",
+          "duration": "60s"
+        }
+      ]
+    }
+  ]
+}

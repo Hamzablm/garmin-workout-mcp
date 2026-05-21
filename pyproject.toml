@@ -1,0 +1,28 @@
+[project]
+name = "garmin-workout-mcp"
+version = "0.1.0"
+description = "Local stdio MCP server for validating and uploading Garmin Connect workouts."
+readme = "README.md"
+authors = [
+    { name = "Hamza" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "garminconnect[workout]>=0.3.3",
+    "mcp[cli]>=1.27.1",
+    "pydantic>=2.13.4",
+    "rapidfuzz>=3.14.5",
+]
+
+[project.scripts]
+garmin-workout-auth = "garmin_workout_mcp.auth:main"
+garmin-workout-mcp = "garmin_workout_mcp:main"
+
+[build-system]
+requires = ["uv_build>=0.9.26,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]
